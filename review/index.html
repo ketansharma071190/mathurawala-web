@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex">
 <title>Mathurawala · Review Request Card (print)</title>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +18,7 @@ h1,h2,.serif{font-family:Fraunces,Georgia,serif}
 .screen-note p{margin-top:6px;font-size:14px;color:#444}
 .screen-note code{background:#f5f5f5;padding:2px 6px;border-radius:4px;font-size:13px}
 
-/* Card — A5 size, printable */
+/* Card: A5 size, printable */
 .card-wrap{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;max-width:900px;margin:0 auto}
 .card{width:148mm;min-height:100mm;background:var(--cream);border-radius:16px;padding:24px 22px;box-shadow:0 8px 24px rgba(0,0,0,.15);display:flex;flex-direction:column;align-items:center;text-align:center;page-break-inside:avoid}
 .card .logo{height:42px;margin-bottom:14px}
@@ -34,7 +35,7 @@ h1,h2,.serif{font-family:Fraunces,Georgia,serif}
 /* Hindi card variant */
 .card.hindi .headline{font-size:20px}
 
-/* Bill slip strip — smaller, landscape */
+/* Bill slip strip: smaller, landscape */
 .strip{width:58mm;background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px 10px;font-size:10px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .strip .logo{height:28px;margin-bottom:6px}
 .strip .text{font-size:10px;color:#333;line-height:1.4;margin-bottom:8px}
@@ -54,7 +55,7 @@ h1,h2,.serif{font-family:Fraunces,Georgia,serif}
 <body>
 
 <div class="screen-note">
-  <h2>Mathurawala — Review Velocity Cards (print this page)</h2>
+  <h2>Mathurawala: Review Velocity Cards (print this page)</h2>
   <p><b>Before printing:</b> replace the QR placeholder below with the actual Google review QR code.<br>
   Get your review link from: Google Business Profile → "Get more reviews" → copy the short link → generate QR at <code>qr.io</code> or <code>qrcode-monkey.com</code>. Save as <code>review-qr.png</code> and drop it in <code>website/assets/</code>. Then update the <code>&lt;img src&gt;</code> paths below and reprint.<br><br>
   <b>Place the A5 cards:</b> one on each table + one at the billing counter. The bill strip goes inside the carry bag or printed on the back of the receipt.<br><br>
