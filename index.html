@@ -233,6 +233,44 @@ footer .social svg{width:16px;height:16px;flex:none}
  .fran .cards{grid-template-columns:1fr 1fr}
 }
 @media(max-width:520px){.dish-grid,.pillar-grid{grid-template-columns:1fr}}
+.nav .nav-dir{display:none}
+.hero .walkin{margin-top:18px;font-size:clamp(16px,1.7vw,18px);font-weight:600;color:var(--navy);max-width:520px}
+.dish .cap .p{font-size:15px;font-weight:700;color:var(--teal);margin-top:8px}
+.dish.lead{grid-column:1/-1;display:grid;grid-template-columns:1.25fr 1fr;align-items:center}
+.dish.lead .ph{aspect-ratio:3/2;height:100%}
+.dish.lead .cap{padding:26px 34px}
+.dish.lead .cap .t{font-size:clamp(23px,3vw,32px);line-height:1.15}
+.dish.lead .cap .d{font-size:16px;margin-top:10px}
+.dish.lead .cap .p{font-size:17px;margin-top:12px}
+.season{margin:26px auto 0;max-width:760px;text-align:center;font-size:16px;color:var(--ink2)}
+.season b{color:var(--navy)}
+.season a{color:var(--teal);font-weight:700;text-decoration:underline}
+.reach{margin-top:38px}
+.reach h3{font-size:clamp(21px,2.4vw,27px);font-weight:800;color:var(--navy);margin-bottom:14px}
+.reach .ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.reach a{display:block;background:var(--paper);border-radius:14px;padding:22px 24px;border-left:3px solid var(--teal);transition:.2s}
+.reach a:hover{border-left-color:var(--gold);box-shadow:0 10px 24px rgba(16,36,60,.08)}
+.reach .t{font-family:Fraunces,serif;font-weight:700;color:var(--navy);font-size:17px}
+.reach .d{font-size:14px;color:var(--ink2);margin-top:5px}
+.reach .go{display:inline-block;font-size:13.5px;font-weight:700;color:var(--teal);margin-top:9px;text-decoration:underline}
+@media(max-width:1000px){
+ .nav{gap:12px}
+ .nav .nav-dir{display:inline-block;margin-left:auto;padding:10px 18px}
+}
+@media(max-width:880px){
+ .hero{padding-top:20px}
+ .hero .wrap{padding-top:14px}
+ .dish.lead{grid-template-columns:1fr}
+ .dish.lead .ph{height:auto}
+ .dish.lead .cap{padding:18px 22px 24px}
+ .reach .ways{grid-template-columns:1fr;gap:12px}
+}
+@media(max-width:520px){
+ header .nav{padding:0 18px}
+ .brand img{height:32px}
+ .hero .cta-dir{width:100%;text-align:center}
+}
+@media(max-width:370px){.brand img{height:28px}.nav .nav-dir{padding:9px 14px}}
 </style>
 <link rel="canonical" href="https://mathurawalafoods.com/">
 </head>
@@ -254,6 +292,7 @@ footer .social svg{width:16px;height:16px;flex:none}
    <a class="btn btn-gold menu-order" href="https://wa.me/919322134970?text=Radhe%20Radhe%20Mathurawala%2C%20I%20want%20to%20order%20for%20pickup.">Order on WhatsApp</a>
   </nav>
   <a class="btn btn-gold nav-order" href="https://wa.me/919322134970?text=Radhe%20Radhe%20Mathurawala%2C%20I%20want%20to%20order%20for%20pickup.">Order on WhatsApp</a>
+  <a class="btn btn-gold nav-dir" href="https://www.google.com/maps/dir/?api=1&destination=Mathurawala+Baner+Pune&destination_place_id=ChIJh64r_xK_wjsR5vPH1P8qlAY" target="_blank" rel="noopener">Directions</a>
   <label for="navtog" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
  </div>
 </header>
@@ -267,10 +306,11 @@ footer .social svg{width:16px;height:16px;flex:none}
    <div class="kicker">Mathurawala at Balewadi Phata, Baner</div>
    <h1>Mathura ka <span class="u">asli swad</span>. Baner, Pune.</h1>
    <p class="sub">The food of Krishna's city, made live every single day. Kachori sabji, bedai, chaat, kulhad lassi and fresh mithai, exactly the way Mathura has made it for generations.</p>
+   <p class="walkin">Seedha aaiye. Just walk in, no order needed. Open every day, 9&nbsp;AM to 10:30&nbsp;PM.</p>
    <div class="cta">
-    <a class="btn btn-gold" href="#food">See the food</a>
-    <a class="btn btn-out" href="https://www.google.com/maps/dir/?api=1&destination=Mathurawala+Baner+Pune" target="_blank" rel="noopener">Get directions</a>
-    <a class="btn btn-out" href="https://wa.me/919322134970?text=Radhe%20Radhe%2C%20I%20want%20to%20order%20for%20pickup.">Order for pickup</a>
+    <a class="btn btn-gold cta-dir" href="https://www.google.com/maps/dir/?api=1&destination=Mathurawala+Baner+Pune&destination_place_id=ChIJh64r_xK_wjsR5vPH1P8qlAY" target="_blank" rel="noopener">Get directions</a>
+    <a class="btn btn-out" href="#food">See the food</a>
+    <a class="btn btn-out" href="https://wa.me/919322134970?text=Radhe%20Radhe%2C%20I%20want%20sweet%20boxes%20or%20a%20big%20order.%0AItems%3A%0ADate%20and%20time%3A">Sweet boxes or big order</a>
     <a class="btn btn-out" href="https://wa.me/c/919322134970" target="_blank" rel="noopener">See our WhatsApp catalogue</a>
    </div>
    <div class="meta">Made live, every single day  ·  Pure vegetarian  ·  Since 2023</div>
@@ -279,7 +319,7 @@ footer .social svg{width:16px;height:16px;flex:none}
  </div>
 </section>
 
-<div class="strip"><div class="wrap"><p>Open every day, 9 AM to 10:30 PM. <em>Balewadi Phata, Baner.</em></p></div></div>
+<div class="strip"><div class="wrap"><p>Samosa Rs 25. Kachori sabji Rs 35. <em>Andar aaiye, Balewadi Phata, Baner.</em></p></div></div>
 
 <section class="pillars"><div class="wrap">
  <div class="sec-head"><div class="kicker t">What we never compromise</div>
@@ -298,19 +338,22 @@ footer .social svg{width:16px;height:16px;flex:none}
   <h2>Mathura's signatures, made live.</h2>
   <p>Fried fresh, simmered slow, served the moment it is ready.</p></div>
  <div class="dish-grid">
-  <div class="dish"><div class="ph"><picture><source type="image/webp" srcset="./assets/dish-bedai-sabji-oct.webp"><img loading="lazy" decoding="async" src="./assets/dish-bedai-sabji-oct.jpg" alt="Bedai Sabji"></picture></div>
-   <div class="cap"><span class="tag">Mathura classic</span><div class="t">Bedai Sabji</div><div class="d">Stuffed urad dal bedai with slow-cooked aloo sabji. The real Braj nashta.</div></div></div>
+  <div class="dish lead"><div class="ph"><picture><source type="image/webp" srcset="./assets/real/kachori-bedai-sabji.webp"><img loading="lazy" decoding="async" width="1200" height="800" src="./assets/real/kachori-bedai-sabji.jpg" alt="Mathura ki kachori sabji and bedai sabji in leaf bowls at Mathurawala, Baner"></picture></div>
+   <div class="cap"><span class="tag">Mathura ka nashta</span><div class="t">Kachori Sabji with Bedai</div><div class="d">The sabji is thin on purpose, the Mathura way: the kachori soaks it up.</div><div class="p">Kachori sabji Rs&nbsp;35. Bedai&nbsp;sabji&nbsp;Rs&nbsp;35.</div></div></div>
+  <div class="dish"><div class="ph"><picture><source type="image/webp" srcset="./assets/real/oct-samosa-plate-800.webp"><img loading="lazy" decoding="async" src="./assets/real/oct-samosa-plate.jpg" alt="Aloo samosa with green chutney and saunth"></picture></div>
+   <div class="cap"><span class="tag">Chai ke saath</span><div class="t">Aloo Samosa</div><div class="d">Crisp aloo samosa with green chutney and saunth.</div><div class="p">Rs 25</div></div></div>
   <div class="dish"><div class="ph"><picture><source type="image/webp" srcset="./assets/real/real-chole-bhature.webp"><img loading="lazy" decoding="async" src="./assets/real/real-chole-bhature.jpg" alt="Chole Bhature"></picture></div>
-   <div class="cap"><span class="tag">Fills the table</span><div class="t">Chole Bhature</div><div class="d">Fluffy bhature, slow-cooked chole. The plate that feeds everyone.</div></div></div>
+   <div class="cap"><span class="tag">Fills the table</span><div class="t">Chole Bhature</div><div class="d">Fluffy bhature, slow-cooked chole. The plate that feeds everyone.</div><div class="p">Rs 140</div></div></div>
   <div class="dish"><div class="ph"><picture><source type="image/webp" srcset="./assets/real/real-aloo-tikki.webp"><img loading="lazy" decoding="async" src="./assets/real/real-aloo-tikki.jpg" alt="Aloo Tikki Chaat"></picture></div>
-   <div class="cap"><span class="tag">Chaat counter</span><div class="t">Aloo Tikki Chaat</div><div class="d">Crisp tikki, dahi, chutneys and sev. The reason the evening crowd shows up.</div></div></div>
+   <div class="cap"><span class="tag">Chaat counter</span><div class="t">Aloo Tikki Chaat</div><div class="d">Crisp tikki, dahi, chutneys and sev. The reason the evening crowd shows up.</div><div class="p">Rs 90</div></div></div>
   <div class="dish"><div class="ph"><picture><source type="image/webp" srcset="./assets/new-kulhad-lassi.webp"><img loading="lazy" decoding="async" src="./assets/new-kulhad-lassi.jpg" alt="Kulhad Lassi"></picture></div>
    <div class="cap"><span class="tag">In a clay kulhad</span><div class="t">Kulhad Lassi</div><div class="d">Thick and malai-topped, kesar and pista, in an earthen kulhad. Mathura in a cup.</div></div></div>
   <div class="dish"><div class="ph"><picture><source type="image/webp" srcset="./assets/real/real-kesar-rabdi.webp"><img loading="lazy" decoding="async" src="./assets/real/real-kesar-rabdi.jpg" alt="Mathura Wali Rabdi"></picture></div>
-   <div class="cap"><span class="tag">Mathura's sweet</span><div class="t">Mathura Wali Rabdi</div><div class="d">Slow-cooked rabdi with kesar, thick malai and the patient Mathura hand.</div></div></div>
+   <div class="cap"><span class="tag">Mathura's sweet</span><div class="t">Mathura Wali Rabdi</div><div class="d">Slow-cooked rabdi with kesar, thick malai and the patient Mathura hand.</div><div class="p">Rs 80 for 100 g</div></div></div>
   <div class="dish"><div class="ph"><picture><source type="image/webp" srcset="./assets/real/oct-jalebi.webp"><img loading="lazy" decoding="async" src="./assets/real/oct-jalebi.jpg" alt="Jalebi"></picture></div>
-   <div class="cap"><span class="tag">Hot from the kadhai</span><div class="t">Jalebi</div><div class="d">Crisp ghee jalebi, coiled and dipped, served hot and fresh.</div></div></div>
+   <div class="cap"><span class="tag">Hot from the kadhai</span><div class="t">Jalebi</div><div class="d">Crisp ghee jalebi, coiled and dipped, served hot and fresh.</div><div class="p">Rs 60 for 100 g</div></div></div>
  </div>
+ <p class="season"><b>Gajar halwa, for winter.</b> Rs 80 for 100 g at the counter. Boxes now on Zomato and Swiggy too. <a href="./menu/">See the full menu</a></p>
 </div></section>
 
 <section class="band">
@@ -371,7 +414,7 @@ footer .social svg{width:16px;height:16px;flex:none}
    <div><b>Slow Braj dals</b> · dal makhni, rajma, kadhi, chole</div>
    <div><b>Parathe & rice combos</b> · made to order</div>
   </div>
-  <p style="margin-top:24px"><a class="btn btn-out" href="#visit">Come for lunch</a></p>
+  <p style="margin-top:24px"><a class="btn btn-out" href="https://www.google.com/maps/dir/?api=1&destination=Mathurawala+Baner+Pune&destination_place_id=ChIJh64r_xK_wjsR5vPH1P8qlAY" target="_blank" rel="noopener">Come for lunch</a></p>
  </div>
  <div class="media"><picture><source type="image/webp" srcset="./assets/real/oct-paratha-thali.webp"><img loading="lazy" decoding="async" src="./assets/real/oct-paratha-thali.jpg" alt="Paratha thali at Mathurawala, Baner"></picture></div>
 </div></div></section>
@@ -409,17 +452,16 @@ footer .social svg{width:16px;height:16px;flex:none}
   <h2>Visit us in Baner.</h2>
   <div class="rows" style="margin-top:22px">
    <div><b>Address</b> Shop 4, Shivam Complex, Balewadi Phata, Baner Mahalunge Road, Pune 411045</div>
-   <div><b>Metro</b> About 500 m from Balewadi Phata station</div>
-   <div><b>Hours</b> 9:00 AM to 10:30 PM, every day</div>
+   <div><b>Hours</b> 9 AM to 10:30 PM, every day. Just walk in, no order needed.</div>
    <div><b>Phone</b> <a href="tel:+919322134970">+91 93221 34970</a></div>
    <div><b>Delivery</b> Live on Zomato and Swiggy</div>
   </div>
-  <p style="margin-top:22px;display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-out" href="https://www.google.com/maps/dir/?api=1&destination=Mathurawala+Baner+Pune" target="_blank" rel="noopener">Get directions</a> <a class="btn btn-out" href="./faq/">Hours, delivery and more: FAQ</a></p>
+  <p style="margin-top:22px;display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=Mathurawala+Baner+Pune&destination_place_id=ChIJh64r_xK_wjsR5vPH1P8qlAY" target="_blank" rel="noopener">Get directions</a> <a class="btn btn-out" href="./faq/">Hours, delivery and more: FAQ</a></p>
  </div>
  <div class="order-box">
-  <h3>Order direct</h3>
-  <p>Order on WhatsApp and pick up fresh from the counter. Large orders, we deliver.</p>
-  <a class="btn btn-gold" href="https://wa.me/919322134970?text=Radhe%20Radhe%2C%20I%20want%20to%20order%20for%20pickup.">WhatsApp to order</a>
+  <h3>Sweet boxes and big orders</h3>
+  <p>Tell us on WhatsApp what you want and for when. Large orders, we deliver. For a plate at the shop, no message needed, just come.</p>
+  <a class="btn btn-gold" href="https://wa.me/919322134970?text=Radhe%20Radhe%2C%20I%20want%20sweet%20boxes%20or%20a%20big%20order.%0AItems%3A%0ADate%20and%20time%3A">WhatsApp us</a>
   <a class="btn btn-light" href="https://www.zomato.com/pune/mathurawala-baner">Order on Zomato</a>
   <p style="margin-top:18px;font-size:14px">Tyohar ke sandesh chahiye? <a href="https://wa.me/919322134970?text=Haan%2C%20tyohar%20ke%20sandesh%20bhejiye" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700">Say haan on WhatsApp</a>, and save our number, +91 93221 34970, so they reach you.</p>
  </div>
@@ -431,7 +473,15 @@ footer .social svg{width:16px;height:16px;flex:none}
 .mapf-cta{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--teal);text-transform:uppercase;background:rgba(21,131,126,.1);border:1px solid rgba(21,131,126,.3);padding:6px 14px;border-radius:30px;margin-top:2px;transition:.2s}
 .mapf:hover .mapf-cta{background:var(--teal);color:#fff}
 </style>
-<div class="map"><button class="mapf" type="button" aria-label="Open Google Map for Mathurawala, Baner" onclick="var f=document.createElement('iframe');f.src='https://maps.google.com/maps?q=Mathurawala%20Baner%20Pune&z=15&output=embed';f.title='Mathurawala on Google Maps';f.referrerPolicy='no-referrer-when-downgrade';this.replaceWith(f);"><span class="mapf-pin">📍</span><b>Mathurawala · Baner, Pune</b><span class="mapf-cta">Tap to open the map</span></button></div>
+<div class="reach">
+ <h3>How to reach us</h3>
+ <div class="ways">
+  <a href="https://www.google.com/maps/dir/?api=1&origin=Balewadi+Phata+Metro+Station+Pune&destination=Mathurawala+Baner+Pune&destination_place_id=ChIJh64r_xK_wjsR5vPH1P8qlAY&travelmode=walking" target="_blank" rel="noopener"><div class="t">From Balewadi Phata metro station</div><div class="d">About 500 m. Take Baner Road towards Baner Gaon. We are on your right.</div><span class="go">Show the way</span></a>
+  <a href="https://www.google.com/maps/dir/?api=1&origin=Baneshwar+Temple+Baner+Pune&destination=Mathurawala+Baner+Pune&destination_place_id=ChIJh64r_xK_wjsR5vPH1P8qlAY&travelmode=walking" target="_blank" rel="noopener"><div class="t">From Baneshwar temple</div><div class="d">Come out to Baner Road and turn towards Balewadi Phata. We are on your left.</div><span class="go">Show the way</span></a>
+  <a href="https://www.google.com/maps/dir/?api=1&origin=Jupiter+Hospital+Baner+Pune&destination=Mathurawala+Baner+Pune&destination_place_id=ChIJh64r_xK_wjsR5vPH1P8qlAY&travelmode=walking" target="_blank" rel="noopener"><div class="t">From Jupiter Hospital</div><div class="d">Come to Balewadi Phata, then take Baner Road towards Baner Gaon. We are on your right.</div><span class="go">Show the way</span></a>
+ </div>
+</div>
+<div class="map"><button class="mapf" type="button" aria-label="Open Google Map for Mathurawala, Baner" onclick="var f=document.createElement('iframe');f.src='https://maps.google.com/maps?cid=474051139055645670&z=16&output=embed';f.title='Mathurawala on Google Maps';f.referrerPolicy='no-referrer-when-downgrade';this.replaceWith(f);"><span class="mapf-pin">📍</span><b>Mathurawala · Baner, Pune</b><span class="mapf-cta">Tap to open the map</span></button></div>
 </div></section>
 
 <footer>
@@ -444,7 +494,7 @@ footer .social svg{width:16px;height:16px;flex:none}
   <div class="social">
    <a href="https://www.instagram.com/mathurawalaofficial/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>Instagram</a>
    <a href="https://www.zomato.com/pune/mathurawala-baner" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l8.5-1.5L20 11M5 11v8h14v-8M9 19v-5h6v5"/></svg>Zomato</a>
-   <a href="https://www.google.com/maps/search/?api=1&query=Mathurawala+Baner+Pune" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12A7 7 0 0 0 5 10c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>Google reviews</a>
+   <a href="https://www.google.com/maps/search/?api=1&query=Mathurawala+Baner+Pune&query_place_id=ChIJh64r_xK_wjsR5vPH1P8qlAY" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12A7 7 0 0 0 5 10c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>Google reviews</a>
   </div>
   <div class="fine">Bharat ka asli swaad &middot; Radhe Radhe<br>Baner, Pune &middot; Pure vegetarian</div>
  </div>

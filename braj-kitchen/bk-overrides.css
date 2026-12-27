@@ -195,3 +195,33 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Directions button in the header, phones only */
+.bk-nav .bk-nav-dir {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  header .bk-nav {
+    gap: 12px;
+    padding: 0 18px;
+  }
+  .bk-nav .bk-brand img {
+    height: 32px;
+  }
+  .bk-nav .bk-nav-dir {
+    display: inline-block;
+    margin-left: auto;
+    padding: 10px 18px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 370px) {
+  .bk-nav .bk-brand img {
+    height: 28px;
+  }
+  .bk-nav .bk-nav-dir {
+    padding: 9px 14px;
+  }
+}
